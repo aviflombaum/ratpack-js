@@ -1,0 +1,35 @@
+/* Block */
+.navigation {
+  position: sticky;
+  top: 0;
+  background: var(--color-background);
+  box-shadow: var(--shadow-sm);
+  z-index: 50;
+  transition: transform var(--transition-duration);
+}
+
+/* Element */
+.navigation__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: var(--space-md);
+}
+
+.navigation__logo {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.navigation__logo:hover {
+  color: var(--color-primary);
+}
+
+.navigation__logo:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}

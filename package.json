@@ -1,0 +1,46 @@
+{
+  "name": "create-ratpack",
+  "version": "0.1.0",
+  "description": "Generate modern, accessible microsites with Vite + Handlebars",
+  "author": "Avi Flombaum",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-ratpack": "./bin/cli.js",
+    "ratpack": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "prepublishOnly": "bun test"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "ejs": "^3.1.10",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "keywords": [
+    "microsite",
+    "vite",
+    "generator",
+    "template",
+    "static-site",
+    "handlebars",
+    "ratpack"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avinyc/ratpack-js.git"
+  },
+  "engines": {
+    "node": ">=20",
+    "bun": ">=1.0"
+  }
+}

@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+
+# Builds and artifacts
+dist/
+*.log
+
+# IDE/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Coverage and temp files
+coverage/
+*.tmp
+*.swp

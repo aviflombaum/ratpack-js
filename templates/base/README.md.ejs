@@ -1,0 +1,59 @@
+# <%= siteName %>
+
+<%= description %>
+
+Built with [Ratpack](https://github.com/avinyc/ratpack-js) — Modern microsite generator.
+
+## Development
+
+```bash
+# Install dependencies
+bun install
+
+# Start dev server
+bun run dev
+```
+
+Visit [http://localhost:3000](http://localhost:3000)
+
+## Build
+
+```bash
+# Build for production
+bun run build
+
+# Preview production build
+bun run preview
+```
+
+## Project Structure
+
+```
+src/
+├── index.html              # Main entry point
+├── main.js                 # Main JavaScript entry
+├── styles/
+│   ├── main.css           # Imports all CSS
+│   ├── theme.css          # CSS variables & theme
+│   ├── reset.css          # CSS reset
+│   ├── utilities.css      # Utility classes
+│   └── components/        # Component-specific styles
+├── scripts/
+│   ├── registry.js        # Component auto-initialization
+│   ├── components/        # Component JavaScript
+│   └── utils/             # Shared utilities
+├── partials/
+│   ├── components/        # Interactive components
+│   └── ui/                # Atomic UI elements
+└── assets/
+    ├── images/
+    └── fonts/
+```
+
+## Tech Stack
+
+- **Build tool:** Vite 5.x
+- **Runtime:** Bun
+- **HTML composition:** vite-plugin-handlebars
+- **Styling:** Vanilla CSS with CSS variables (BEM)
+- **Scripting:** Vanilla JavaScript (ES modules)

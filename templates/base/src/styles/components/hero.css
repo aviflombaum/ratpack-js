@@ -1,0 +1,45 @@
+/* Block */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+  color: var(--color-background);
+  padding: var(--space-2xl) var(--container-padding);
+}
+
+/* Element */
+.hero__container {
+  max-width: var(--container-max-width);
+  text-align: center;
+}
+
+.hero__title {
+  font-size: var(--font-size-fluid-2xl);
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+  line-height: 1.2;
+}
+
+.hero__subtitle {
+  font-size: var(--font-size-fluid-lg);
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .hero__subtitle {
+    font-size: var(--font-size-lg);
+  }
+}

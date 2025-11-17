@@ -1,0 +1,17 @@
+/* Block */
+.footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-text-muted);
+  padding-block: var(--space-xl);
+  margin-top: var(--space-3xl);
+}
+
+/* Element */
+.footer__container {
+  text-align: center;
+}
+
+.footer p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

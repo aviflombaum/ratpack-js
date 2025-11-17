@@ -1,0 +1,42 @@
+import { defineConfig } from 'vite'
+import handlebars from 'vite-plugin-handlebars'
+import { resolve } from 'path'
+
+export default defineConfig({
+  plugins: [
+    handlebars({
+      partialDirectory: [
+        resolve(__dirname, 'src/partials'),
+        resolve(__dirname, 'src/partials/components'),
+        resolve(__dirname, 'src/partials/ui'),
+      ],
+      context: {
+        siteName: '<%= siteName %>',
+        year: <%= year %>,
+        metadata: {
+          description: '<%= description %>',
+          author: '<%= author %>',
+        },
+      },
+      compileOptions: {
+        preventIndent: true,
+      },
+    }),
+  ],
+  root: './src',
+  publicDir: '../public',
+  build: {
+    outDir: '../dist',
+    emptyOutDir: true,
+    cssCodeSplit: true,
+    rollupOptions: {
+      input: {
+        main: './src/index.html',
+      },
+    },
+  },
+  server: {
+    port: 3000,
+    open: true,
+  },
+})
